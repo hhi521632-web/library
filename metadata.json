@@ -1,0 +1,6 @@
+{
+  "name": "FolioDesk — Library Management System",
+  "description": "Multi-library management system for cataloging books, managing members, issuing and returning loans, and tracking overdue fines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
